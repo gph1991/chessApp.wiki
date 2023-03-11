@@ -10,7 +10,8 @@
 
 
 其他App的缺点
-
+![其他App](https://github.com/gph1991/chessApp/blob/main/otherapp.jpg)
 
 
 我的App
+![我的App](https://github.com/gph1991/chessApp/blob/main/myapp.jpg)
